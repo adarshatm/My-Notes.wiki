@@ -46,3 +46,7 @@ Action: When Action is called, it finds all the relevant transformations and pul
 
 Commonly used transformations : map and filter
 
+Run RuleEngine:
+cdts10hdbe01d:mm2dusr:/development/mm2/apps/ProjectEagle/RulesEngine/current/scripts> ./startRuleEngine.sh
+
+
